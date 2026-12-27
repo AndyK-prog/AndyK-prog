@@ -39,7 +39,7 @@
 
 ## /contacts
 
-📮 Telegram: [@Andrey_Kres](https://t.me/Andrey_Kres)
+📮  [Telegram](https://t.me/Andrey_Kres)
 
 ---
 
