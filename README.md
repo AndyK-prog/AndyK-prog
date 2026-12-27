@@ -39,7 +39,7 @@
 
 ## /contacts
 
-📦 📧 [andkr2009@gmail.com](mailto:andkr2009@gmail.com)
+📮 Telegram: [@Andrey_Kres](https://t.me/Andrey_Kres)
 
 ---
 
